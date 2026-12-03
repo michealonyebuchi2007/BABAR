@@ -608,6 +608,7 @@ main .recent_order a {
 
   .right .recent-updates {
     padding: 30px;
+    margin: 0 auto;
   }
 
   .right .sales-analytics {
